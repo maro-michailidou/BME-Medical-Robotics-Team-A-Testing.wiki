@@ -1,4 +1,6 @@
-# Welcome to the BME-Medical-Robotics-Team-A-Testing wiki! 
+# Welcome to the BME-Medical-Robotics-Team-A-Testing wiki!
+I created specific test cases for error handling, incorrect inputs and validation of proper output for the system. In total **24** tests cases were created, **19** which were running normally, and **5** test cases which failed or errored during execution. The failed test cases are included in the current code base but not in the documentation, in case anyone wishes to debug the system further, at a later date. 
+ 
 ## A list of what every test case does is available here. 
 
 ### **TestRST_4DOF_finger_model**
