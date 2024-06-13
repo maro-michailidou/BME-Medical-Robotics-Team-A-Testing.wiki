@@ -1,4 +1,4 @@
- **TestRST_4DOF_finger_model**
+### **TestRST_4DOF_finger_model**
 - **testConstructor**: Verifies the correct construction of the 4DOF finger model by checking that the properties `P_ph`, `M_ph`, and `D_ph` are set to `0.05`, and ensuring that `fingerRobotModel` is an instance of `rigidBodyTree` and `ikSolver` is an instance of `generalizedInverseKinematics`.
 
 - **testGetFingerEEPosition**: Tests the `getFingerEEPosition` method by moving the finger to a new position `[0.2, 0.2, 0.2]` and verifying that the end-effector position matches this new position within a specified tolerance (`1e-6`).
@@ -51,7 +51,7 @@ Verifies the function `get_forward_transformation_matrix` with different angles,
 - **Numerical Solver**:
   Used to assess the numerical inverse kinematics solver's accuracy by initializing the `RST_4DOF_finger_model` with specified finger segment lengths and call the numerical solver to move the finger to the target position and then, retrieve the end effector position and joint angles.
 
-*Here, it should be noted that this isn't an actual numerical solver that Nikos has implemented in the RST_4DOF function, but an iterative one, and the naming of the solver is a mishap on my part, one that Madga and Nikos were kind enough to point out to me when they reviewed my code. The numerical name of the function, was kept in order to avoid unnecessary changes in the code, but the clarification is important in this report to avoid any confusion.* 
+*Here, it should be noted that this isn't an actual numerical solver that Nikos has implemented in the RST_4DOF function, but an iterative one, and the naming of the solver. The numerical name of the function, was kept in order to avoid unnecessary changes in the code, but the clarification is important in this report to avoid any confusion.* 
 
 - **Analytical Solver Results**:
   - Analyze the joint angles computed by the analytical solver.
